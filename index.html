@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills Test</title>
+
+    <link rel="stylesheet" href="style.css">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body style="background-color: rgb(113, 182, 182);">
+
+    <!--NAVIGATION BAR -->   
+            
+
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="javascript:void(0)"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1fPjyNg5xFEOtT5wBIhcsb3H__yQMgGnnE6Y-yCOr6VzFjiJQctV9dWo&s=10" height="50"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                <a class="nav-link" href="index.html">Enroll</a>
+                </li>
+            </ul>
+            <form class="d-flex">
+                <button class="btn btn-outline-primary m-1" type="button">Log In</button>
+                <button class="btn btn-outline-primary m-1" type="button">Sign Up</button>
+                <button class="btn btn-primary" type="button">Get Started</button>
+            </form>
+            </div>
+        </div>
+        </nav>
+
+    
+    <!--Main-->    
+
+        <div class="container bg-dark">
+            <h1 style="color: rgb(255, 255, 255); text-align: center; padding: 20px;">
+                OBMC Student Enrollment Form
+            </h1>
+        </div>
+        
+        <div class="container bg-dark">
+            <h5 style="color: rgb(255, 255, 255); text-align: center;">
+                Fill out the form below to enroll
+            </h5>
+        </div>
+
+    <!-- Forms -->
+    
+     <div class="container bg-dark text-white rounded p-5 mt-5">
+
+           <form action="" method="post">
+
+                <h2>Student Information</h2>
+
+                <div class="form-group">
+                       <label for="form-name" class="for-label">First Name:</label> 
+                <input type="text" name="username" id="form-name" class="textinput form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="form-email" class="for-label">Last Name:</label> 
+                    <input type="email" name="emailaddress" id="form-email"class="textinput form-control">
+                </div>
+
+                <div class="from-group">
+                    <label for="form-tel" class="for-label">Birthdate:</label> 
+                    <input type="tel" name="telephone" id="form-tel"class="textinput form-control">
+                </div>
+
+                <div class="from-group">
+                    <label for="form-tel" class="for-label">Gender:</label> 
+                    <input type="tel" name="telephone" id="form-tel"class="textinput form-control">
+                </div>
+
+                <label for="sizes" class="for-label">Grade Level:</label>
+                <select name="size" id="sizes" class="form-select">
+                    <option>Casa</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                    <option>10</option>
+                    <option>11</option>
+                    <option>12</option>
+                </select> 
+
+                <label for="sizes" class="for-label">Gender:</label>
+                <select name="size" id="sizes" class="form-select">
+                    <option>Male</option>
+                    <option>Female</option>
+                </select> 
+
+                <div class="from-group">
+                    <label for="form-tel" class="for-label">Email Adress</label> 
+                    <input type="tel" name="telephone" id="form-tel"class="textinput form-control">
+                </div>
+
+                <div class="from-group">
+                    <label for="form-tel" class="for-label">Contact</label> 
+                    <input type="tel" name="telephone" id="form-tel"class="textinput form-control">
+                </div>
+
+                <h2 style="margin: 10px;">
+                    Other Information
+                </h2>
+
+                <h6>
+                    Mode of Learning
+                </h6>
+
+
+                    <div class="form-check">
+                            <label class="form-check-label">
+                                <input type="radio" name="color" value="Onsite" class="form-check-input"> Onsite
+                            </label>
+                    </div>
+
+                    <div class="form-check">
+                            <label class="form-check-label">
+                                <input type="radio" name="color" value="Online" class="form-check-input"> Online
+                            </label>
+
+                    </div>
+
+                    
+       
+                <button type="button" class="btn btn-info mt-5">
+
+                    Submit Enrollment
+                </button>
+
+           </form>
+    </div>
+
+    
+</body>
+</html>

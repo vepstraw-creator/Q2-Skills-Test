@@ -1,0 +1,58 @@
+  body {
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+  }
+
+
+.topnav{
+  background-color: #f8f8f8;
+  overflow: hidden;
+}
+
+
+.topnav a{
+  float: left;
+  display: block;
+  color: #185d76;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  border-bottom: 3px solid transparent;
+}
+
+
+.topnav a:hover{
+  border-bottom: 3px solid #185d76;
+}
+
+
+.topnav a.active{
+  border-bottom: 3px solid #185d76;
+}
+
+
+.btn{
+  background-color: #185d76;
+}
+
+
+.card img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;    
+}
+
+.container {
+    border-radius: 16px 16px 16px 16px
+}
+
+.container {
+    margin: 50px 24px 32px 24px;
+}
